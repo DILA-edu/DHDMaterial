@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr6284" source="T18n0848_p0030a10">
 <使用方法><施咒法><手印 t="諸羅剎娑印">即以此印，屈二水輪入於掌中，是諸羅剎娑印。</手印></施咒法></使用方法>
 

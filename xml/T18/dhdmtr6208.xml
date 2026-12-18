@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr6208" source="T18n0848_p0025a17">
 <使用方法><施咒法>復次<手印>以智慧手，下垂作施願形。</手印>頌曰：
 　如是與願印　　世依之所說

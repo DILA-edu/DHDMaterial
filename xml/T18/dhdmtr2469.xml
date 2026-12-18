@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2469" source="T18n0912_p0932b13">
 <p><使用方法><施咒法>護摩諸支分　　備在於右邊
 　二杓空器物　　<物品>蘇蜜油柴</物品>等

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 
 <text id="dhdmtr6173" source="T18n0848_p0005a13">
     <使用方法><施咒法>行者次於中　　定意觀大日

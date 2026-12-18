@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr6212" source="T18n0848_p0025b18">
 <使用方法><施咒法>復次<手印  t="鉤印">以定慧手一合為拳，舒智慧手，風輪屈第三節，猶如環相。</手印>頌曰：
 　如是名鉤印　　諸佛救世者

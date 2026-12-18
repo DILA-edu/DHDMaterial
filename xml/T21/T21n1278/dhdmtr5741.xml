@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr5741" source="T21n1278_p0333b07">
 <咒語 source="T21n1278_p0332a07">唵(一)　佉使(二合)跛(二)　莎嚩訶(三)　唵(四)　跛佉使(二合)莎嚩訶</咒語>
 

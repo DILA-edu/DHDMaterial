@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2528" source="T19n0923_p0022c13">
 <使用方法><施咒法>三禮　次懺悔受戒菩提心，次承事真言七遍，次佛結界，請大輪金剛稽請偈：
 　稽首殊結大花齒　　力士密跡大輪王

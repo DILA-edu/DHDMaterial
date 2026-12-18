@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr6211" source="T18n0848_p0025b10">
 <使用方法><施咒法>復次<手印  t="勝願索印">以定摩手，五輪內向為拳，而舒風輪，圓屈相合。</手印>頌曰：
 　此勝願索印　　壞諸造惡者

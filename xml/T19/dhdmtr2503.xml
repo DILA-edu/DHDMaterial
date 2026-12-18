@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2503" source="T19n0921_p0018b18">
 <使用方法><施咒法>次結塗香印　　<手印  t="塗香印">觀掌向外竪
 　止羽握右觀</手印>　　心想塗香雲

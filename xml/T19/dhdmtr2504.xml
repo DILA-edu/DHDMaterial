@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2504" source="T19n0921_p0018b24">
 <使用方法><施咒法>次結花鬘印　　<手印  t="花鬘印">止觀仰相叉
 　二定屈如環　　慧輔定下節</手印>

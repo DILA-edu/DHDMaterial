@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2694" source="T21n1199_p0002b10">
 <使用方法><施咒法><手印  t="焚香供養印">二手三補吒　　地竪住水下
 　二火屈上節　　和合少下水

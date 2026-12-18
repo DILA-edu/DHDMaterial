@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr3133" source="T18n0912_p0930a27">
 <p><使用方法><施咒法><物品>白檀</物品>塗尊位　　辦事明千遍
 　次以慈悲眼　　觀念諸眾生

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr5384" source="T21n1246_p0222a25">
 <咒名>心中心呪</咒名>曰：
 <咒語>唵(一)　毘嚕迦耶(二)　多賴耶(三)　牟闍耶(四)　薩婆獨契瓢(五)　薩婆奔諾(六)　三婆羅(七)　阿毘目枳(八)　嗗嚕莎呵(九)</咒語>

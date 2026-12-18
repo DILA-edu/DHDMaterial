@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2114" source="T20n1171_p0707c26">
 <使用方法><施咒法>次結曼殊羯磨印　　<手印  t="曼殊羯磨印">二羽皆作金剛拳
 　禪羽置於自心上　　右手猶如執劍勢</手印>

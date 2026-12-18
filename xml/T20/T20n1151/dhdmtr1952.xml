@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr1952" source="T20n1151_p0613b11">
 當誦<咒名>念珠真言</咒名>曰：
 <咒語>唵嚩日囉(二合引)愚呬耶(二合引)惹跛三麼曳吽</咒語>

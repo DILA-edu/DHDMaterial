@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr5153" source="T21n1223_p0132b15">
 <使用方法><施咒法><物品>珠</物品>合於掌中，真言以加持。</施咒法></使用方法>
 

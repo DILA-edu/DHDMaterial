@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr5910" source="T21n1295_p0380c22">
 <咒名>塗香真言</咒名>曰。<使用方法><施咒法>中名指彈，少<物品>塗香</物品>獻淡。</施咒法></使用方法>
 

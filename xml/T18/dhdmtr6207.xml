@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr6207" source="T18n0848_p0025a12">
 <使用方法><施咒法>復次<手印>以智慧手，上向而作施無畏形。</手印>頌曰：
 　能施與一切　　眾生類無畏

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr5238" source="T21n1231_p0166b25">
 <p><使用方法><施咒法>南無十方等正覺　　三世一切具三身
 　南無一切大乘法　　南無不退菩薩眾

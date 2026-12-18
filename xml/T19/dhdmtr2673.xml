@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2673" source="T19n0939_p0093a27">
 <咒名>金剛橛真言</咒名>
 <使用方法><施咒法>次誦金剛橛真言，以橛釘地。真言曰：</施咒法></使用方法>

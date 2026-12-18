@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr3134" source="T18n0912_p0931b13">
 <使用方法>次陳四微密　　儀軌當修習
 　本尊真言印　　身口意相應

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2778" source="T21n1201_p0020b06">
 <p><使用方法><方法名稱>無動金剛寶山印第一</方法名稱>
 <施咒法><手印  t="寶山身密印">金剛堅固內相叉，是名寶山身密印</手印>

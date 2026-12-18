@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2662" source="T19n0939_p0089a24">
 <p><使用方法><施咒法>又復說偈喻曰：
 　譬如眾蜂採蓮花　　遇夜花合不能出

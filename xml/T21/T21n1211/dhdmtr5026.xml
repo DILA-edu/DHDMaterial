@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr5026" source="T21n1211_p0046b07">
 <p><使用方法><施咒法>瑜伽者應辦　　<物品>閼伽二新器</物品>
 　<物品>商佉</物品>或<物品>金銀</物品>　　<物品>雜寶</物品>及<物品>熟銅</物品>

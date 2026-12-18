@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2766" source="T21n1201_p0019a04">
 <咒名>塗香供養印明第五</咒名>
 <使用方法><施咒法>印如前，誦明曰：</施咒法></使用方法>

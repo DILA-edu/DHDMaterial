@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2473" source="T18n0912_p0933c26">
 <使用方法><施咒法>次第遶軍荼　　鋪<物品>臭惡刺草</物品>
 　苦參炷<物品>爐</物品>中　　火著灑<物品>淨水</物品>

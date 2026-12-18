@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2421" source="T20n1193_p0931b16">
 <使用方法><施咒法>　想成三寶已　　安心寂不動
 　即以金剛索　　繫閉六根門

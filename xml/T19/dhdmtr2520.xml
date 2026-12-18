@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2520" source="T19n0922_p0021a29">
 <使用方法><施咒法>次獻<物品>閼伽水</物品>　　<物品>時花</物品>汎其上
 　<物品>寶藥香種子</物品>　　置之於水內

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2470" source="T18n0912_p0932c05">
 <使用方法><施咒法>賀字引其聲　　却按聲齊果
 　行人在其左　　師以慧執<物品>杵</物品>

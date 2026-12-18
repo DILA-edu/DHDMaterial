@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2126" source="T20n1171_p0708c21">
 <咒名>文殊師利忿怒陀羅尼</咒名>
 <咒語>唵嚩日囉(二合)底乞叉拏(三合)俱嚕(二合)馱瞋那瞋那吽(引)泮吒</咒語>

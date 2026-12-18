@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr3137" source="T19n0922_p0020b05">
   先淨身口意　　歸命佛法僧
 　敬禮遍照尊　　十方諸聖眾

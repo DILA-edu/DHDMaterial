@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr6210" source="T18n0848_p0025b03">
 <使用方法><施咒法>復次<手印>以智慧手為拳，而舒火輪水輪，以虛空輪而在其下。</手印>頌曰：
 　此名一切佛　　世依悲生眼

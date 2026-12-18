@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2507" source="T19n0921_p0019a06">
 <使用方法><施咒法>次結燈明印　　<手印  t="燈明印">觀羽密作拳
 　竪念慧側輔</手印>　　真言誦三遍

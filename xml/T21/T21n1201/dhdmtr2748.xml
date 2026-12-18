@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2748" source="T21n1201_p0016a16">
 <使用方法><施咒法>若有夢諸惡相者，即誦此明曰：</施咒法></使用方法>
 <咒語>唵嚩日囉(二合)那羅呵那麼他盤闍囉拏吽泮吒</咒語>

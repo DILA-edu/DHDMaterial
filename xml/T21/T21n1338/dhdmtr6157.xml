@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr6157" source="T21n1338_p0640b02">
 <咒名>摩利支天呪</咒名>三
 <咒語>唵(上)摩利支曳　薩婆薩多婆頞陀利沙利娑(上聲)婆(去聲)訶</咒語>

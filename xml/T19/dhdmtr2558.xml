@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2558" source="T19n0923_p0028a01">
 <咒名>佛部淨珠真言</咒名>曰：
 <咒語>唵(一)　遏部羯弭惹曳(二句)　悉睇悉馱刺梯(三句)　莎(去二合)嚩訶(四句)</咒語>

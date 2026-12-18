@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr5452" source="T21n1251_p0244b04">
 <p><使用方法><施咒法>又曼茶羅眾請已竟，至誠心作禮而唱此言。即偈曰：
 　大悲救世尊　　善導一切智

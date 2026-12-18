@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2517" source="T19n0922_p0021a02">
 <使用方法><施咒法>次結被甲印　　<手印  t="被甲印">止觀各為拳
 　持輪橫在掌　　止拳而安心

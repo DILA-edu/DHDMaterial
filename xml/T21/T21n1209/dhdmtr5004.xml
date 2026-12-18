@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr5004" source="T21n1209_p0040c06">
 <p><使用方法><施咒法>又見自心月　　金剛具五峯
 　中有所持明　　流射金剛火

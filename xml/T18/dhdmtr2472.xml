@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2472" source="T18n0912_p0933a12">
 <p><使用方法><施咒法>若求增長者　　名布瑟置迦
 　喜悅心相應　　<時間 t="pt">月九至十五</時間> 

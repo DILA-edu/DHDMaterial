@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr6200" source="T18n0848_p0024c01">
 <使用方法><施咒法>復<手印>舒定慧二手作歸命合掌，風輪相捻，以二空輪加於上，形如朅伽。</手印>頌曰：
 　此大慧刀印　　一切佛所說

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr2468" source="T18n0912_p0932b08">
 <使用方法><施咒法>散<物品>華</物品>於軍荼　　獻<物品>閼伽香水</物品>
 　金剛拳舒風　　用攪閼伽水

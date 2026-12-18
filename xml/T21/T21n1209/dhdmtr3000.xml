@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr3000" source="T21n1209_p0039c23">
 <使用方法><施咒法>次寶二風寶(餘准此)
 　法以火如蓮　　業建火逼風

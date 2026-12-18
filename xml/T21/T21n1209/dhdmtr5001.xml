@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="dhd.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schema/dhd.rnc" type="application/relax-ng-compact-syntax"?>
 <text id="dhdmtr5001" source="T21n1209_p0040a04">
 四佛同四印，<咒名>金剛佛真言</咒名>
 <咒語>吽薩怛嚩(二合)𮧬日哩(二合)惹嚩(二合)邏末羅拘嚕(二合)馱吽(引)發吒(半音)阿鼻詵(去)左𤚥</咒語>
